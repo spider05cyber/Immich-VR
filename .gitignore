@@ -1,0 +1,75 @@
+# ------------------------------------------------------------------
+# Immich-VR .gitignore
+# Only Assets/, Packages/ and ProjectSettings/ are needed to open the
+# project. Unity regenerates everything else.
+# ------------------------------------------------------------------
+
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
+/.utmp/
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build output
+*.apk
+*.aab
+*.unitypackage
+/MetaBuild_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Crash dumps and OS clutter
+mono_crash.*
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Not part of this project
+/Apple-Vision-Pro-UI-Kit-Demo/
+/_code_backup_*/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Large files kept out of Git (see README, "Depth model")
+# The .meta file IS committed, so the scene reconnects to the model
+# automatically once it is downloaded into Assets/Models/.
+/Assets/Models/model.onnx
+
+# Vision UI kit demo room: 50 MB, used only by the kit's demo scene
+/Assets/Samples/Demo/Environment/
+/Assets/Samples/Demo/Environment.meta
+/Assets/Samples/Demo/VisionUIDemoScene.unity
+/Assets/Samples/Demo/VisionUIDemoScene.unity.meta
+
+# Empty folders. Git can't store an empty folder, so a committed .meta
+# for one makes Unity warn and delete it on a fresh clone. Only the
+# .meta is ignored: files added to these folders later are still
+# committed, and Unity recreates the folder's .meta itself.
+/Assets/Shaders.meta
+/Assets/StreamingAssets.meta
+/Assets/XR/Settings 1.meta
